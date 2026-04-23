@@ -1,0 +1,2 @@
+Please refer to Sensory(TM) EULA when downloading the model files from Sensory(TM) VoiceHub.
+Please refer to https://doc.sensory.com/tnl/7.6/reference/overview/ for SDK license.

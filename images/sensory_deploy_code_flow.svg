@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 1235 1004">
+  <!-- Generator: Adobe Illustrator 29.8.2, SVG Export Plug-In . SVG Version: 2.1.1 Build 3)  -->
+  <defs>
+    <style>
+      .st0 {
+        stroke: #4672c4;
+        stroke-dasharray: 3 3;
+      }
+
+      .st0, .st1, .st2, .st3, .st4 {
+        stroke-miterlimit: 10;
+      }
+
+      .st0, .st5, .st2 {
+        fill: none;
+      }
+
+      .st1 {
+        fill: #41719c;
+      }
+
+      .st1, .st2 {
+        stroke: #41719c;
+      }
+
+      .st6, .st7 {
+        font-family: Arial-BoldMT, Arial;
+        font-size: 12px;
+        font-weight: 700;
+        isolation: isolate;
+      }
+
+      .st6, .st3 {
+        fill: #4672c4;
+      }
+
+      .st7, .st4 {
+        fill: #fff;
+      }
+
+      .st3 {
+        stroke: #939393;
+      }
+
+      .st4 {
+        stroke: #4d87bb;
+        stroke-width: 2px;
+      }
+    </style>
+  </defs>
+  <path class="st5" d=""/>
+  <g>
+    <g>
+      <path class="st3" d="M.5,89.5h72v-36H.5v36" pointer-events="all"/>
+      <path class="st3" d="M.5,89.5h72v-36H.5v36" pointer-events="all"/>
+      <path class="st3" d="M29.3,48.5v-24,9.6h-4.8V14.9l2.4-2.4h19.2l2.4,2.4v19.2h-4.8v-9.6,24h-7.2v-19.2,19.2h-7.2M31.7,5.3c0,2.65,2.15,4.8,4.8,4.8s4.8-2.15,4.8-4.8-2.15-4.8-4.8-4.8-4.8,2.15-4.8,4.8" pointer-events="all"/>
+      <path class="st0" d="M36.5,89.5v406" pointer-events="stroke"/>
+      <g>
+        <rect class="st5" x=".5" y="53.5" width="72" height="36" pointer-events="all"/>
+        <text class="st7" transform="translate(23.16 68.19)"><tspan x="0" y="0">User</tspan><tspan x="-8" y="14.4">Speech</tspan></text>
+      </g>
+    </g>
+    <g>
+      <path class="st3" d="M312.5,89.5h142v-36h-142v36" pointer-events="all"/>
+      <path class="st3" d="M383.5,49.5" pointer-events="all"/>
+      <path class="st0" d="M383.5,89.5l-1,551" pointer-events="stroke"/>
+      <g>
+        <rect class="st5" x="312.5" y="53.5" width="142" height="36" pointer-events="all"/>
+        <text class="st7" transform="translate(366.5 68.19)"><tspan x="0" y="0">Audio</tspan><tspan x="-22.35" y="14.4">Enhancement</tspan></text>
+      </g>
+    </g>
+    <g>
+      <path class="st3" d="M642.5,89.5h100v-50h-100v50" pointer-events="all"/>
+      <path class="st3" d="M692.5,33.94" pointer-events="all"/>
+      <path class="st0" d="M692.5,89.5v638" pointer-events="stroke"/>
+      <g>
+        <rect class="st5" x="642.5" y="39.5" width="100" height="50" pointer-events="all"/>
+        <text class="st7" transform="translate(669.49 60.19)"><tspan x="0" y="0">sensory</tspan><tspan x="-9.33" y="14.4">inferencing</tspan></text>
+      </g>
+    </g>
+    <g>
+      <path class="st3" d="M162.5,89.5h100v-36h-100v36" pointer-events="all"/>
+      <path class="st3" d="M212.5,49.5" pointer-events="all"/>
+      <path class="st0" d="M212.5,89.5v456" pointer-events="stroke"/>
+      <g>
+        <rect class="st5" x="162.5" y="53.5" width="100" height="36" pointer-events="all"/>
+        <text class="st7" transform="translate(187.5 70.19)"><tspan x="0" y="0">PDM Mic</tspan><tspan x="-11" y="14.4">ISR/USB ISR</tspan></text>
+      </g>
+    </g>
+    <path class="st4" d="M388.5,266.5v-76h-12v76h12" pointer-events="all"/>
+    <path class="st4" d="M217.5,190.5v-51h-12v51h12" pointer-events="all"/>
+    <path class="st4" d="M217.5,545.5v-50h-12v50h12" pointer-events="all"/>
+    <path class="st4" d="M391.5,618.5v-78h-12v78h12" pointer-events="all"/>
+    <g>
+      <path class="st5" d="M9.5,128.5h214v-28H9.5v28" pointer-events="all"/>
+      <text class="st6" transform="translate(84.81 118.5)"><tspan x="0" y="0">OK Infineon</tspan></text>
+    </g>
+    <g>
+      <path class="st5" d="M219.5,188.5h122v-28h-122v28" pointer-events="all"/>
+      <text class="st6" transform="translate(252.48 178.5)"><tspan x="0" y="0">10ms data</tspan></text>
+    </g>
+    <g>
+      <path class="st5" d="M419.5,248.5h122v-28h-122v28" pointer-events="all"/>
+      <text class="st6" transform="translate(441.81 238.5)"><tspan x="0" y="0">AE processing</tspan></text>
+    </g>
+    <g>
+      <path class="st5" d="M42.5,488.5h180v-59H42.5v59" pointer-events="all"/>
+      <text class="st6" transform="translate(86.17 462.5)"><tspan x="0" y="0">Switch off lights</tspan><tspan x="7.66" y="14.4">in the kitchen</tspan></text>
+    </g>
+    <g>
+      <path class="st5" d="M232.5,528.5h122v-28h-122v28" pointer-events="all"/>
+      <text class="st6" transform="translate(265.48 518.5)"><tspan x="0" y="0">10ms data</tspan></text>
+    </g>
+    <g>
+      <path class="st5" d="M423.5,588.5h122v-28h-122v28" pointer-events="all"/>
+      <text class="st6" transform="translate(445.81 578.5)"><tspan x="0" y="0">AE processing</tspan></text>
+    </g>
+    <g>
+      <path class="st5" d="M552.5,708.5h122v-69h-122v69" pointer-events="all"/>
+      <text class="st6" transform="translate(573.17 677.5)"><tspan x="0" y="0">Notification to</tspan><tspan x="17.31" y="14.4">sensory</tspan><tspan x="7.99" y="28.8">inferencing</tspan></text>
+    </g>
+    <g>
+      <path class="st3" d="M492.5,89.5h100v-36h-100v36" pointer-events="all"/>
+      <path class="st3" d="M542.5,49.5" pointer-events="all"/>
+      <path class="st0" d="M542.5,89.5v634" pointer-events="stroke"/>
+      <g>
+        <rect class="st5" x="492.5" y="53.5" width="100" height="36" pointer-events="all"/>
+        <text class="st7" transform="translate(510.16 69.19)"><tspan x="0" y="0">Inferencing</tspan><tspan x="18.66" y="14.4">Task</tspan></text>
+      </g>
+    </g>
+    <path class="st4" d="M547.5,393.5v-76h-12v76h12" pointer-events="all"/>
+    <path class="st4" d="M547.5,723.5v-76h-12v76h12" pointer-events="all"/>
+    <g>
+      <path class="st5" d="M400.5,679.5h122v-45h-122v45" pointer-events="all"/>
+      <text class="st6" transform="translate(421.48 660.5)"><tspan x="0" y="0">AE processed</tspan><tspan x="27.68" y="14.4">data</tspan></text>
+    </g>
+    <g>
+      <path class="st5" d="M560.5,379.5h122v-45h-122v45" pointer-events="all"/>
+      <text class="st6" transform="translate(585.99 360.5)"><tspan x="0" y="0">Wakeword</tspan><tspan x="-2.32" y="14.4">notification</tspan></text>
+    </g>
+    <g>
+      <path class="st5" d="M392.5,379.5h122v-50h-122v50" pointer-events="all"/>
+      <text class="st6" transform="translate(418.42 358.5)"><tspan x="0" y="0">AE processed</tspan><tspan x="27.68" y="14.4">data</tspan></text>
+    </g>
+    <g>
+      <path class="st5" d="M238.5,328.5h122v-28h-122v28" pointer-events="all"/>
+      <text class="st6" transform="translate(258.8 318.5)"><tspan x="0" y="0">USB quad data</tspan></text>
+    </g>
+    <g>
+      <path class="st2" d="M382.5,640.5h-60.88" pointer-events="stroke"/>
+      <path class="st1" d="M313.62,640.5l8-4v8l-8-4Z" pointer-events="all"/>
+    </g>
+    <g>
+      <path class="st5" d="M239.5,676.5h122v-28h-122v28" pointer-events="all"/>
+      <text class="st6" transform="translate(259.8 666.5)"><tspan x="0" y="0">USB quad data</tspan></text>
+    </g>
+    <g>
+      <path class="st2" d="M383.5,292.5h-63.88" pointer-events="stroke"/>
+      <path class="st1" d="M311.62,292.5l8-4v8l-8-4Z" pointer-events="all"/>
+    </g>
+    <g>
+      <path class="st2" d="M382.5,624.5h150.88" pointer-events="stroke"/>
+      <path class="st1" d="M541.38,624.5l-8,4v-8l8,4Z" pointer-events="all"/>
+    </g>
+    <g>
+      <path class="st2" d="M547.5,388.07v5.43h137" pointer-events="stroke"/>
+      <path class="st1" d="M692.5,393.5l-8,4v-8l8,4Z" pointer-events="all"/>
+    </g>
+    <g>
+      <path class="st2" d="M383.5,317.5h149.88" pointer-events="stroke"/>
+      <path class="st1" d="M533.38,317.5l-8,4v-8l8,4Z" pointer-events="all"/>
+    </g>
+    <g>
+      <path class="st2" d="M547.5,723.5l137-.94" pointer-events="stroke"/>
+      <path class="st1" d="M692.5,722.51l-7.97,4.05-.05-8,8.02,3.95Z" pointer-events="all"/>
+    </g>
+    <path class="st2" d="M391.5,540.5h26.4v78h-26.4" pointer-events="stroke"/>
+    <g>
+      <path class="st2" d="M217.5,545.5h156.88" pointer-events="stroke"/>
+      <path class="st1" d="M377.43,545.5l-8,4v-8l8,4Z" pointer-events="all"/>
+    </g>
+    <g>
+      <path class="st2" d="M36.5,495.5h161" pointer-events="stroke"/>
+      <path class="st1" d="M203.39,495.5l-8,4v-8l8,4Z" pointer-events="all"/>
+    </g>
+    <path class="st2" d="M217.5,186.93v3.57h172" pointer-events="stroke"/>
+    <path class="st1" d="M396.5,190.54l-8,4v-8l8,4Z" pointer-events="all"/>
+    <g>
+      <path class="st2" d="M36.5,139.5h161" pointer-events="stroke"/>
+      <path class="st1" d="M203.41,139.5l-8,4v-8l8,4Z" pointer-events="all"/>
+    </g>
+    <path class="st2" d="M389.5,190.5h25.4v76.2h-25.4" pointer-events="stroke"/>
+  </g>
+  <path class="st5" d=""/>
+  <path class="st1" d="M388.5,266.93l8-4v8l-8-4Z" pointer-events="all"/>
+  <path class="st1" d="M391.5,618.5l8-4v8l-8-4Z" pointer-events="all"/>
+</svg>
